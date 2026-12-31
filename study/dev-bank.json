@@ -1,0 +1,183 @@
+{
+ "rows": 45211,
+ "columns": [
+  "age",
+  "job",
+  "marital",
+  "education",
+  "default",
+  "balance",
+  "housing",
+  "loan"
+ ],
+ "misses": {
+  "0.01": {
+   "rows": 452,
+   "trials": 40,
+   "truly unique": 0.4959,
+   "average miss": {
+    "sample only": 0.2842,
+    "oneofakind": 0.0986,
+    "unrelated columns": 0.0931
+   },
+   "bias": 0.0439,
+   "nine in ten within": 0.1712,
+   "worst": 0.3524,
+   "inside promised miss": 0.95
+  },
+  "0.02": {
+   "rows": 904,
+   "trials": 40,
+   "truly unique": 0.4777,
+   "average miss": {
+    "sample only": 0.2472,
+    "oneofakind": 0.0729,
+    "unrelated columns": 0.0798
+   },
+   "bias": 0.0378,
+   "nine in ten within": 0.1616,
+   "worst": 0.3125,
+   "inside promised miss": 0.875
+  },
+  "0.05": {
+   "rows": 2261,
+   "trials": 40,
+   "truly unique": 0.4352,
+   "average miss": {
+    "sample only": 0.2093,
+    "oneofakind": 0.0228,
+    "unrelated columns": 0.0658
+   },
+   "bias": 0.0011,
+   "nine in ten within": 0.0544,
+   "worst": 0.0922,
+   "inside promised miss": 0.975
+  },
+  "0.1": {
+   "rows": 4521,
+   "trials": 40,
+   "truly unique": 0.4988,
+   "average miss": {
+    "sample only": 0.1649,
+    "oneofakind": 0.014,
+    "unrelated columns": 0.0582
+   },
+   "bias": -0.0013,
+   "nine in ten within": 0.0335,
+   "worst": 0.0525,
+   "inside promised miss": 1.0
+  },
+  "0.25": {
+   "rows": 11303,
+   "trials": 40,
+   "truly unique": 0.4593,
+   "average miss": {
+    "sample only": 0.1175,
+    "oneofakind": 0.0103,
+    "unrelated columns": 0.0523
+   },
+   "bias": -0.0039,
+   "nine in ten within": 0.0212,
+   "worst": 0.0304,
+   "inside promised miss": 0.975
+  }
+ },
+ "blurs": [
+  {
+   "share": 0.02,
+   "columns": 5,
+   "true before": 0.0033,
+   "estimated after": 0.0038,
+   "true after": 0.0033,
+   "left out": 0
+  },
+  {
+   "share": 0.05,
+   "columns": 5,
+   "true before": 0.0022,
+   "estimated after": 0.0021,
+   "true after": 0.0022,
+   "left out": 0
+  },
+  {
+   "share": 0.1,
+   "columns": 5,
+   "true before": 0.3201,
+   "estimated after": 0.0077,
+   "true after": 0.0051,
+   "left out": 0
+  },
+  {
+   "share": 0.02,
+   "columns": 7,
+   "true before": 0.5487,
+   "estimated after": 0.0272,
+   "true after": 0.0144,
+   "left out": 2
+  },
+  {
+   "share": 0.05,
+   "columns": 6,
+   "true before": 0.8138,
+   "estimated after": 0.0288,
+   "true after": 0.0226,
+   "left out": 1
+  },
+  {
+   "share": 0.1,
+   "columns": 6,
+   "true before": 0.0595,
+   "estimated after": 0.024,
+   "true after": 0.0199,
+   "left out": 1
+  },
+  {
+   "share": 0.02,
+   "columns": 8,
+   "true before": 0.8429,
+   "estimated after": 0.0272,
+   "true after": 0.0243,
+   "left out": 3
+  },
+  {
+   "share": 0.05,
+   "columns": 6,
+   "true before": 0.5493,
+   "estimated after": 0.0266,
+   "true after": 0.019,
+   "left out": 1
+  },
+  {
+   "share": 0.1,
+   "columns": 8,
+   "true before": 0.8489,
+   "estimated after": 0.0287,
+   "true after": 0.0354,
+   "left out": 2
+  },
+  {
+   "share": 0.02,
+   "columns": 7,
+   "true before": 0.8274,
+   "estimated after": 0.0278,
+   "true after": 0.042,
+   "left out": 1
+  },
+  {
+   "share": 0.05,
+   "columns": 5,
+   "true before": 0.0013,
+   "estimated after": 0.0017,
+   "true after": 0.0013,
+   "left out": 0
+  },
+  {
+   "share": 0.1,
+   "columns": 8,
+   "true before": 0.8396,
+   "estimated after": 0.0273,
+   "true after": 0.0332,
+   "left out": 2
+  }
+ ]
+}
