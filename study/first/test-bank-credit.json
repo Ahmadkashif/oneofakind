@@ -1,0 +1,272 @@
+{
+ "bank": {
+  "rows": 45211,
+  "columns": [
+   "age",
+   "job",
+   "marital",
+   "education",
+   "default",
+   "balance",
+   "housing",
+   "loan"
+  ],
+  "misses": {
+   "0.01": {
+    "rows": 452,
+    "trials": 40,
+    "truly unique": 0.4959,
+    "average miss": {
+     "sample only": 0.2842,
+     "oneofakind": 0.1812,
+     "unrelated columns": 0.0931
+    },
+    "bias": 0.0027,
+    "nine in ten within": 0.4426,
+    "worst": 0.5826,
+    "inside promised miss": 0.75
+   },
+   "0.02": {
+    "rows": 904,
+    "trials": 40,
+    "truly unique": 0.4777,
+    "average miss": {
+     "sample only": 0.2472,
+     "oneofakind": 0.1147,
+     "unrelated columns": 0.0798
+    },
+    "bias": 0.0711,
+    "nine in ten within": 0.274,
+    "worst": 0.5221,
+    "inside promised miss": 0.8
+   },
+   "0.05": {
+    "rows": 2261,
+    "trials": 40,
+    "truly unique": 0.4352,
+    "average miss": {
+     "sample only": 0.2093,
+     "oneofakind": 0.0814,
+     "unrelated columns": 0.0658
+    },
+    "bias": 0.0687,
+    "nine in ten within": 0.2439,
+    "worst": 0.3118,
+    "inside promised miss": 0.525
+   },
+   "0.1": {
+    "rows": 4521,
+    "trials": 40,
+    "truly unique": 0.4988,
+    "average miss": {
+     "sample only": 0.1649,
+     "oneofakind": 0.0615,
+     "unrelated columns": 0.0582
+    },
+    "bias": 0.0595,
+    "nine in ten within": 0.2145,
+    "worst": 0.2613,
+    "inside promised miss": 0.55
+   },
+   "0.25": {
+    "rows": 11303,
+    "trials": 40,
+    "truly unique": 0.4593,
+    "average miss": {
+     "sample only": 0.1175,
+     "oneofakind": 0.037,
+     "unrelated columns": 0.0523
+    },
+    "bias": 0.037,
+    "nine in ten within": 0.1184,
+    "worst": 0.1369,
+    "inside promised miss": 0.575
+   }
+  },
+  "blurs": [
+   {
+    "share": 0.05,
+    "true before": 0.8337,
+    "estimated after": 0.046,
+    "true after": 0.0504,
+    "left out": 1,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.8357,
+    "estimated after": 0.0471,
+    "true after": 0.0434,
+    "left out": 1,
+    "columns": 8
+   },
+   {
+    "share": 0.05,
+    "true before": 0.8456,
+    "estimated after": 0.0427,
+    "true after": 0.027,
+    "left out": 2,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.8425,
+    "estimated after": 0.0458,
+    "true after": 0.0405,
+    "left out": 2,
+    "columns": 8
+   },
+   {
+    "share": 0.05,
+    "true before": 0.8368,
+    "estimated after": 0.0495,
+    "true after": 0.0442,
+    "left out": 1,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.8376,
+    "estimated after": 0.0489,
+    "true after": 0.0429,
+    "left out": 1,
+    "columns": 8
+   }
+  ]
+ },
+ "credit": {
+  "rows": 30000,
+  "columns": [
+   "LIMIT_BAL",
+   "SEX",
+   "EDUCATION",
+   "MARRIAGE",
+   "AGE",
+   "PAY_0",
+   "PAY_2",
+   "BILL_AMT1"
+  ],
+  "misses": {
+   "0.01": {
+    "rows": 300,
+    "trials": 40,
+    "truly unique": 0.6893,
+    "average miss": {
+     "sample only": 0.1674,
+     "oneofakind": 0.1217,
+     "unrelated columns": 0.1376
+    },
+    "bias": -0.0354,
+    "nine in ten within": 0.3317,
+    "worst": 0.6479,
+    "inside promised miss": 0.775
+   },
+   "0.02": {
+    "rows": 600,
+    "trials": 40,
+    "truly unique": 0.6581,
+    "average miss": {
+     "sample only": 0.1519,
+     "oneofakind": 0.0906,
+     "unrelated columns": 0.0765
+    },
+    "bias": -0.0492,
+    "nine in ten within": 0.3438,
+    "worst": 0.4544,
+    "inside promised miss": 0.85
+   },
+   "0.05": {
+    "rows": 1500,
+    "trials": 40,
+    "truly unique": 0.6093,
+    "average miss": {
+     "sample only": 0.1504,
+     "oneofakind": 0.0328,
+     "unrelated columns": 0.0749
+    },
+    "bias": -0.0009,
+    "nine in ten within": 0.0816,
+    "worst": 0.153,
+    "inside promised miss": 0.8
+   },
+   "0.1": {
+    "rows": 3000,
+    "trials": 40,
+    "truly unique": 0.7172,
+    "average miss": {
+     "sample only": 0.0829,
+     "oneofakind": 0.0145,
+     "unrelated columns": 0.0481
+    },
+    "bias": 0.0005,
+    "nine in ten within": 0.0272,
+    "worst": 0.0765,
+    "inside promised miss": 0.9
+   },
+   "0.25": {
+    "rows": 7500,
+    "trials": 40,
+    "truly unique": 0.6918,
+    "average miss": {
+     "sample only": 0.0479,
+     "oneofakind": 0.0083,
+     "unrelated columns": 0.0382
+    },
+    "bias": 0.0035,
+    "nine in ten within": 0.022,
+    "worst": 0.0349,
+    "inside promised miss": 0.875
+   }
+  },
+  "blurs": [
+   {
+    "share": 0.05,
+    "true before": 0.9893,
+    "estimated after": 0.0493,
+    "true after": 0.0353,
+    "left out": 2,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.988,
+    "estimated after": 0.0369,
+    "true after": 0.0317,
+    "left out": 4,
+    "columns": 8
+   },
+   {
+    "share": 0.05,
+    "true before": 0.988,
+    "estimated after": 0.0385,
+    "true after": 0.032,
+    "left out": 3,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.9877,
+    "estimated after": 0.0273,
+    "true after": 0.034,
+    "left out": 4,
+    "columns": 8
+   },
+   {
+    "share": 0.05,
+    "true before": 0.9893,
+    "estimated after": 0.0411,
+    "true after": 0.032,
+    "left out": 3,
+    "columns": 8
+   },
+   {
+    "share": 0.1,
+    "true before": 0.99,
+    "estimated after": 0.0448,
+    "true after": 0.042,
+    "left out": 2,
+    "columns": 8
+   }
+  ]
+ }
+}
